@@ -12,12 +12,18 @@ The "Media" directory is dedicated to storing images, screenshots, and various m
 
 ## Organization
 
-To ensure efficient use and management of media assets, the "Media" directory is organized into subdirectories and categorized by their purpose or relevance. Common subdirectories may include:
+To ensure efficient use and management of media assets, the "Media" directory is organized into subdirectories and categorized by their purpose or relevance. Subdirectories include but are not limited to:
 
 - `images/`: General-purpose images.
 - `screenshots/`: Screenshots illustrating software functionality.
 - `logos/`: Project logos and branding materials.
 
 Team members and contributors can easily access and reference media assets from this directory to enrich the content and visual presentation of the InflamEase wiki.
+
+## images 
+## screenshots 
+## logos 
+
+
 
 For contributors wishing to add or update media assets, please follow the guidelines outlined in the project's [Media Contribution Guidelines](media/contribution_guidelines.md).
